@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://maslankasoftware.pl/sitemap.xml
