@@ -7,3 +7,6 @@ Strona internetowa [maslankasoftware.pl](https://maslankasoftware.pl) — pojedy
 konrad@maslankasoftware.pl
 
 © 2026 Maslanka Software
+## Publikacja
+
+Strona jest publikowana automatycznie z gałęzi `main` przez GitHub Pages.
